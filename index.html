@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Meu Portfólio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script defer src="script.js"></script>
+  <script src="main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+  <div id="particles-js"></div>
+  <div class="overlay"></div>
+  <div class="background-animation" id="background-animation"></div>
+
+  <header>
+    <div class="logo"></div>
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre Mim</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Olá, eu sou a Carine</h1>
+    <p>Estudante de Engenharia de Software e Desenvolvedora Web</p>
+  </section>
+  
+  <section id="sobre">
+    <h2>Sobre Mim</h2>
+    <div class="sobre-card">
+      <div class="sobre-texto">
+         <h1>Sobre Mim</h1>
+        <p>
+          Olá! Me chamo <strong>Carine Lima</strong> e sou estudante de Engenharia de Software, apaixonada por tecnologia, inovação e soluções criativas. Desde que comecei meus estudos, venho explorando áreas como desenvolvimento web, programação e design de interfaces.
+        </p>
+        <p>
+          Tenho um olhar atento aos detalhes, gosto de desafios e estou sempre buscando aprender algo novo. Meu objetivo é transformar ideias em experiências digitais funcionais, bonitas e eficientes.
+        </p>
+        <p>
+          Atualmente, estou focada em aprimorar minhas habilidades com HTML, CSS, JavaScript e frameworks modernos, além de desenvolver projetos práticos que me ajudem a crescer na área.
+        </p>
+        <p>
+          Seja bem-vindo(a) ao meu portfólio — um espaço onde compartilho minha jornada, projetos e tudo que venho construindo com muito empenho!
+        </p>
+        <div class="botoes-sobre">
+          <a href="documento/Curriculum.pdf" target="_blank" class="btn">📄 Baixar Currículo</a>
+          <a href="documento/Carta de apresentação.pdf" target="_blank" class="btn secundario">📝 Carta de Apresentação</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projetos">
+    <h2>Projetos</h2>
+    <div class="grid">
+      <div class="project-card">
+        <img src="imagens/financeiro.png" alt="Sistema Financeiro">
+        <h3>Sistema Financeiro</h3>
+        <p>Controle de receitas e despesas com relatórios e exportação.</p>
+        <a href="https://financeiro-jo93.onrender.com/login">Acesse o projeto</a>
+      </div>
+
+      <div class="project-card">
+        <img src="imagens/agenda.png" alt="Sistema de Agenda">
+        <h3>Sistema de Agenda</h3>
+        <p>Agendamento de consultas com painel administrativo.</p>
+        <a href="#">Acesse o projeto</a>
+      </div>
+
+      <div class="project-card">
+        <img src="imagens/landing page.png" alt="Landing Page">
+        <h3>Landing Page</h3>
+        <p>Página responsiva para apresentação de serviços.</p>
+        <a href="#">Acesse o projeto</a>
+      </div>
+
+      <div class="project-card">
+        <img src="imagens/power bi.png" alt="Power BI">
+        <h3>Power BI</h3>
+        <p>Dashboard interativo com visualização de dados.</p>
+        <a href="#">Acesse o projeto</a>
+      </div>
+    </div>
+  </section>
+
+<div id="project-modal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h3 id="modal-title">Título do Projeto</h3>
+
+    <video id="modal-video" width="100%" controls>
+      <source src="" type="video/mp4">
+      Seu navegador não suporta vídeo.
+    </video>
+
+    <p id="modal-description">Descrição do projeto...</p>
+
+    <ul id="modal-tech">
+      <li>Tecnologia 1</li>
+      <li>Tecnologia 2</li>
+      <li>Tecnologia 3</li>
+    </ul>
+
+    <div class="modal-buttons">
+      <a id="modal-link" href="#" target="_blank" class="btn">Acessar Projeto</a>
+    </div>
+  </div>
+</div>
+
+
+<section id="habilidades">
+    <h2>Habilidades</h2>
+    <ul class="skills">
+      <li>HTML5</li>
+      <li>CSS3</li>
+      <li>JavaScript</li>
+      <li>React</li>
+      <li>Node.js</li>
+      <li>Power Bi</li>
+      <li>Git e GitHub</li>
+    </ul>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato">
+    <h2>Contato</h2>
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/carine-lima-07b8b5351/" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/CarineLimma" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://www.instagram.com/dev.caahlimma/" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+
+    <form>
+      <input type="text" placeholder="Seu nome" required/>
+      <input type="email" placeholder="Seu e-mail" required/>
+      <textarea placeholder="Sua mensagem" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+  <footer>
+    <p>&copy; 2025 Carine.dev</p>
+  </footer>
+</body>
+</html>
